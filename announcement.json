@@ -1,14 +1,16 @@
 {
-  "3.6": {
+  "3.7": {
     "version": 1,
     "frequency": "once",
     "title": "Leave a review",
     "body": "Rating really helps!",
     "link": { "label": "Rate", "url": "https://apps.apple.com/app/id6757963232?action=write-review" }
   },
-  "offeveryoneElse": {
-    "version": 1,
-    "title": "Update available",
+  
+  "everyoneElse": {
+    "version": 2,
+    "frequency": "once",
+    "title": "Update available, all features no Free",
     "body": "A newer version of Reader is on the App Store."
   }
 }
