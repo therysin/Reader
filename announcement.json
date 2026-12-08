@@ -8,9 +8,9 @@
   },
   
   "everyoneElse": {
-    "version": 2,
+    "version": 3,
     "frequency": "once",
-    "title": "Update available, all features no Free",
+    "title": "Update available, all features now Free",
     "body": "A newer version of Reader is on the App Store."
   }
 }
